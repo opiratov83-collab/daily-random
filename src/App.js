@@ -2,7 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { Users, Shuffle, Plus, X, Clock, UserCheck, RotateCcw, Target } from 'lucide-react';
 
 const FairnessCycleTest = () => {
-  const allParticipants = ['Голубев Владимир', 'Полозков Андрей', 'Климкович Лилия', 'Красноперов Кирилл', 'Макаренкова Ольга', 'Мельников Алексей', 'Хорошунов Юрий', 'Шишков Александр', 'Грицюк Никита'];
+  const allParticipants = ['Корнишев Павел', 'Журавлев Данила', 'Петровский Евгений', 'Соболев Евгений', 'Рудяшко Евгений', 'Максименко Екатерина', 
+                           'Коблова Марина', 'Михайлова Екатерина', 'Лисичкина Калина', 'Мельникова Виктория', 'Киньшин Антон', 'Жданова Виктория', 
+                           'Музыченко Ярослав', 'Мурзакова Юлия', 'Горбатюк Ксения'];
   
   const [participants, setParticipants] = useState([...allParticipants]);
   const [newParticipant, setNewParticipant] = useState('');
